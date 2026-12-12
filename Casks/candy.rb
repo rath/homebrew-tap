@@ -1,6 +1,6 @@
 cask "candy" do
-  version "0.5.0"
-  sha256 "2c01289b0f8ebe8b8a63b426812776e05eefc4612ba6818376292a9d7eb5dc7a"
+  version "0.5.1"
+  sha256 "98538d42d3fed0ac95def41c63c6fceaba627b31a8b6f0909ee076fce494589c"
 
   url "https://github.com/rath/candy/releases/download/v#{version}/Candy-#{version}-macos-arm64.zip"
   name "Candy"
