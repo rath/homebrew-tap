@@ -1,8 +1,8 @@
 class Iotap < Formula
   desc "Trace the file and network I/O of processes"
   homepage "https://iotap.told.me"
-  url "https://github.com/rath/iotap/releases/download/v0.2.2/iotap-aarch64-apple-darwin.tar.gz"
-  sha256 "1dfcb0f3e251cdeff7c1b5cd2f18f1f6e0ddc107a05069988d1e181ccd2f1757"
+  url "https://github.com/rath/iotap/releases/download/v0.2.3/iotap-aarch64-apple-darwin.tar.gz"
+  sha256 "e9be86d785c6a6658d4aa01b0a8b4b0909870e7891e7fb2f34255efc713f103c"
   license "MIT"
 
   on_macos do
@@ -15,13 +15,13 @@ class Iotap < Formula
     depends_on "zlib-ng-compat"
 
     on_arm do
-      url "https://github.com/rath/iotap/releases/download/v0.2.2/iotap-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a4fab70b85b0d00b036b6cb701ff553477db37309444d0d12ad015b72e75d68a"
+      url "https://github.com/rath/iotap/releases/download/v0.2.3/iotap-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "037574d6c591e648047924bfaee729665ec2ca8937da24238700bf885da42b96"
     end
 
     on_intel do
-      url "https://github.com/rath/iotap/releases/download/v0.2.2/iotap-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "aa23e90ff6d29042fab834d5e10aaaeeb9ae7cb5e57ae48091097b01eddd46ea"
+      url "https://github.com/rath/iotap/releases/download/v0.2.3/iotap-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "551179cf67b4d01ce374f07334cfa04ea4dc62adc9e40cff372b489539334176"
     end
   end
 
