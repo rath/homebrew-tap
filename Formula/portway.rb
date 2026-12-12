@@ -1,9 +1,9 @@
 class Portway < Formula
   desc "Compression-first HTTP forwarder"
   homepage "https://github.com/rath/portway"
-  url "https://github.com/rath/portway/releases/download/v0.7.0/portway-aarch64-apple-darwin.tar.gz"
-  version "0.7.0"
-  sha256 "e27d4357b1fb608eed3ffeed1cd45b5c0861f8317a08ef4c21f748659d3090ca"
+  url "https://github.com/rath/portway/releases/download/v0.7.1/portway-aarch64-apple-darwin.tar.gz"
+  version "0.7.1"
+  sha256 "f4b8637a7c882d339c9323ff06c013bfef7202c32a0faad4bb06b03ce8c3abef"
   license "MIT"
 
   on_macos do
@@ -12,13 +12,13 @@ class Portway < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/rath/portway/releases/download/v0.7.0/portway-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9eaf6ad498667d9326699cd454dd3d018e4013e52d653609fdc44a1fb8cb405c"
+      url "https://github.com/rath/portway/releases/download/v0.7.1/portway-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6604ac406dd3fa61a97756d0759924125afd2c093467dd1f0f1cb72cbc4ca27f"
     end
 
     on_intel do
-      url "https://github.com/rath/portway/releases/download/v0.7.0/portway-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "deb6d2ef42b9fa73b12b4db71478e3557b5d2e1d665091ae08b578a861ec25ef"
+      url "https://github.com/rath/portway/releases/download/v0.7.1/portway-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d4c1c4d51fda5c56670e289555931931e0e7f71579e61c0503cf76ba43b24539"
     end
   end
 
